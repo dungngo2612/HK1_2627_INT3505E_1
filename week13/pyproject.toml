@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uetshop-sdk"
+version = "0.1.0"
+description = "Python client for the UetShop pricing and usage API"
+requires-python = ">=3.9"
+dependencies = ["requests>=2.32,<3"]
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+include = ["uetshop_sdk"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
